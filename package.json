@@ -1,0 +1,43 @@
+{
+  "name": "puzzle-arena-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Build, check and package minigames for Puzzle Arena",
+  "license": "Apache-2.0",
+  "type": "module",
+  "repository": {"type": "git", "url": "git+https://github.com/MinhOmega/puzzle-arena-sdk.git"},
+  "scripts": {
+    "dev": "vite",
+    "game:new": "node scripts/game-new.ts",
+    "game:check": "node scripts/game-check.ts",
+    "game:pack": "node scripts/game-pack.ts",
+    "game:import": "node scripts/game-import.ts",
+    "game:install": "node scripts/game-workshop.ts install",
+    "game:update": "node scripts/game-workshop.ts update",
+    "game:verify": "node scripts/game-workshop.ts verify",
+    "game:ids": "node scripts/gen-game-ids.ts",
+    "typecheck": "tsc -p .",
+    "test": "vitest run",
+    "ci": "tsc -p . && node scripts/gen-game-ids.ts --check && vitest run && node scripts/game-check.ts sdk/template && vite build"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "^0.7.18",
+    "@astryxdesign/theme-butter": "^0.7.18",
+    "@stylexjs/stylex": "^0.19.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

@@ -1,0 +1,19 @@
+Puzzle Arena SDK
+Copyright 2026 Vo Ngoc Quang Minh
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It includes word-list data in src/games/_kit/words/data/ that is NOT under the Apache License:
+- vi.ts: Vietnamese words mined from the Leipzig Corpora Collection (vie_news_2022_1M), licensed under
+  Creative Commons Attribution 4.0 (CC BY 4.0). Citation: D. Goldhahn, T. Eckart, U. Quasthoff: Building Large
+  Monolingual Dictionaries at the Leipzig Corpora Collection: From 100 to 200 Languages. LREC 2012.
+- en.ts: English words from SCOWL 2020.12.07 (Kevin Atkinson; permissive SCOWL licence, see
+  LICENSES/LicenseRef-SCOWL.txt), ranked with word frequencies from the Leipzig Corpora Collection
+  (eng_news_2024_300K, CC BY 4.0).
+- blocklist.ts: word blocklists derived from LDNOOBW (CC BY 4.0), dsojevic/profanity-list (MIT) and
+  blue-eyes-vn/vietnamese-offensive-words (MIT), plus our own policy lists.
+The verbatim notices for these sources are in src/games/_kit/words/THIRD-PARTY-NOTICES.txt; how the data was
+derived is in src/games/_kit/words/SOURCES.md. Licence texts: LICENSES/.
+
+This product depends on third-party npm packages under their own licences (MIT, Apache-2.0, ISC, BSD); none of
+them is copied into this repository.

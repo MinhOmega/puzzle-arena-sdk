@@ -1,0 +1,23 @@
+{
+  "name": "puzzle-arena-sdk-mcp",
+  "private": true,
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Dev-only MCP server for building Puzzle Arena game modules (contract, tokens, scaffold, validate, preview, package).",
+  "type": "module",
+  "bin": {
+    "puzzle-arena-sdk-mcp": "./server.ts"
+  },
+  "scripts": {
+    "start": "node server.ts",
+    "test": "node --test test/server.test.ts",
+    "typecheck": "../../node_modules/.bin/tsc -p ."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

@@ -1,0 +1,26 @@
+# Licensing of every file, machine-readable (https://reuse.software). Source files also carry SPDX headers.
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Vo Ngoc Quang Minh"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "src/games/_kit/words/data/vi.ts"
+precedence = "override"
+SPDX-FileCopyrightText = ["Leipzig Corpora Collection", "2026 Vo Ngoc Quang Minh"]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "src/games/_kit/words/data/en.ts"
+precedence = "override"
+SPDX-FileCopyrightText = ["2000-2018 Kevin Atkinson (SCOWL)", "Leipzig Corpora Collection", "2026 Vo Ngoc Quang Minh"]
+SPDX-License-Identifier = "LicenseRef-SCOWL AND CC-BY-4.0"
+
+[[annotations]]
+path = "src/games/_kit/words/data/blocklist.ts"
+precedence = "override"
+SPDX-FileCopyrightText = ["LDNOOBW contributors", "2021 David Sojevic", "blue-eyes-vn contributors", "2026 Vo Ngoc Quang Minh"]
+SPDX-License-Identifier = "CC-BY-4.0 AND MIT AND Apache-2.0"

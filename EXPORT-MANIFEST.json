@@ -1,0 +1,274 @@
+{
+  "format": 1,
+  "hashAlgorithm": "sha256-tree-v1",
+  "treeHash": "sha256:21005d437613379951efc07fe8f23ba56bb7a637658f43ff6d7cc3df1c8e60ec",
+  "license": "Apache-2.0",
+  "licenseOverrides": [
+    {
+      "path": "src/games/_kit/words/data/vi.ts",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "src/games/_kit/words/data/en.ts",
+      "license": "LicenseRef-SCOWL AND CC-BY-4.0"
+    },
+    {
+      "path": "src/games/_kit/words/data/blocklist.ts",
+      "license": "CC-BY-4.0 AND MIT AND Apache-2.0"
+    }
+  ],
+  "files": [
+    {
+      "path": ".claude/skills/puzzle-arena-game/SKILL.md",
+      "sha256": "67c66aee1519926e3d75b770f07f9ade3c89637e8b8fbef51ea51796026cee1f"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "caaa47c6e8ae66aa39c851fce93dbc2c4889855a1591414c0266a3bc7b5da539"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "468318802e3cc83e24223f42fb523ce94f4d0c8fd327cfbb97e4293a6bfefdea"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "sha256": "fd3a263fe19ed8faa9068b43abaebafc02c77897b0c6fc09abc04bb592e5f16e"
+    },
+    {
+      "path": "LICENSES/LicenseRef-SCOWL.txt",
+      "sha256": "f3e1ec7c5bf4ce7086dda2b4bbe3782dea35aedff6e4d432b43df24c4d8dcea5"
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "sha256": "24f09d6d1dc1534b8efcaca939ddec1969cac255471aae25d299ab8e81ada29f"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "5b4b7c6bd3480204fe9dcbdb58c7908cb9cc94ba87c6cec878f76e02a91a4bac"
+    },
+    {
+      "path": "README.md",
+      "sha256": "96d159d64a3fe9506609120bc0ca35a29fff02853f787a4ff56b5889ea212fb5"
+    },
+    {
+      "path": "REUSE.toml",
+      "sha256": "c5ebe4553919cdaa70d51e0007e4b27b582fb75af0ba7868c956072ab1093c78"
+    },
+    {
+      "path": "docs/DIFFICULTY.md",
+      "sha256": "76a1b6db89f6b41e8018f615bc39fc83d9946e84cbe8b42580ce0f2f29e484bd"
+    },
+    {
+      "path": "docs/GAME-SDK.md",
+      "sha256": "fd1ce54a499b8f5ff2f1b781b367029b37017dca9032329786bbf5e8165af1d1"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "e0b24cf5ea65b833da11999ecb8144d040cd9bc01db20f2226b6f7ead1e56a9e"
+    },
+    {
+      "path": "package.json",
+      "sha256": "066e19aef2bb54bb40b1ac9a32354e3f0e589a2ca4a8340ecadc8ad1db225a55"
+    },
+    {
+      "path": "scripts/build-wordlists.ts",
+      "sha256": "79c2ddd249b42a3e057c8a58eb1b4ced84fe1bdbb8d8280d9cdac643bf81ac37"
+    },
+    {
+      "path": "scripts/game-check.test.ts",
+      "sha256": "3bd255a15a3e67342b07aa8b7e656fadeca607f657b3f635a71ecd3817aea938"
+    },
+    {
+      "path": "scripts/game-check.ts",
+      "sha256": "84300e853da7ebb41355681585522f5df0b8eea3ff55829f9888c6f7fc704c6c"
+    },
+    {
+      "path": "scripts/game-import.ts",
+      "sha256": "bfb924f893cee3009b60e77af483febef9eca54b8b940bc6c5473336f1815bab"
+    },
+    {
+      "path": "scripts/game-new.ts",
+      "sha256": "1b267a7e7b6763559f24f30e75d357d59a050a66003c9784102ec01149ea0fb4"
+    },
+    {
+      "path": "scripts/game-pack.ts",
+      "sha256": "11a4d155b6e04b1e86e5b7712f8571626fe3d55e9c75457a719003c4e576da9b"
+    },
+    {
+      "path": "scripts/game-sdk-tools.test.ts",
+      "sha256": "e0051799952272b68efef45f666ad9e414d668376e9305ab0e7b7900a67df5a5"
+    },
+    {
+      "path": "scripts/game-workshop.test.ts",
+      "sha256": "c76f6de63c8865fcb765510ab3f8e4dcf0903ac28cd54b41b9c4244003d9e504"
+    },
+    {
+      "path": "scripts/game-workshop.ts",
+      "sha256": "ca148010d5da6f77cf428b3e5fffd7be06aabfc827212c840ff00a7f5b74b00a"
+    },
+    {
+      "path": "scripts/gen-game-ids.ts",
+      "sha256": "ef531b62af03be37faccd4a14a6060a39fd1f6da3bffc85329bc524347548325"
+    },
+    {
+      "path": "sdk/playground/Playground.tsx",
+      "sha256": "c7090a2dc4e426aeddc2b9c51d5420d7c150cba05f3c1d480cbe298a537717e5"
+    },
+    {
+      "path": "sdk/playground/index.html",
+      "sha256": "043faeff08c79d6059d0a180adbf5f87ea7730867380c6e4b2f7715b6abacbc3"
+    },
+    {
+      "path": "sdk/playground/main.tsx",
+      "sha256": "390ec1e319617b0c7c2e98feb9d637f345d6b6c41e01c8adc627c39fac232fcb"
+    },
+    {
+      "path": "sdk/template/DIFFICULTY.md",
+      "sha256": "fbd0700b62019dcab252e299f519e0fb3b3b796e7f3d05dc8e7d800c7a8a0af6"
+    },
+    {
+      "path": "sdk/template/View.tsx",
+      "sha256": "7a306e113f6c81623bdf18dd747aeb3dd0c5f86790d26eb6103e803442a0f5c5"
+    },
+    {
+      "path": "sdk/template/engine.test.ts",
+      "sha256": "2b605e41c53805c925e81e4500d0514d837aba5ec8fa34e9a56176f6576a7f83"
+    },
+    {
+      "path": "sdk/template/engine.ts",
+      "sha256": "427611416701cb27ec630bb63910915b35895af69b13ab05d9cd02edb7a884d9"
+    },
+    {
+      "path": "sdk/template/index.ts",
+      "sha256": "5aef8901504f7c14b0a02900dddf470e98b2fdc0b681f2bc5d3c517bbbe38684"
+    },
+    {
+      "path": "sdk/template/meta.ts",
+      "sha256": "5b28aa3818ed67bd80b0689c3b0a7e0c8de7dcd843e5df1037e027baf74eaa0f"
+    },
+    {
+      "path": "src/games/_kit/BoardFrame.tsx",
+      "sha256": "93ba6237e049d5332d51543e9d44e17d3b0f424221dac37b50347e46209996e0"
+    },
+    {
+      "path": "src/games/_kit/palette.ts",
+      "sha256": "71df7f294caf35a496f8ae6d0f404763f0b642a960730091cb9a09244ce48fc6"
+    },
+    {
+      "path": "src/games/_kit/search.ts",
+      "sha256": "40e481f18745fd3ce4b278381a4077c44ffe4b922d5bc6aeb4fdbcf20c7e0568"
+    },
+    {
+      "path": "src/games/_kit/words/SOURCES.md",
+      "sha256": "daadde278a5e39763798e54fd27478f2efa088b501b7117e17a1bbbdb0fbe7d7"
+    },
+    {
+      "path": "src/games/_kit/words/THIRD-PARTY-NOTICES.txt",
+      "sha256": "4690e586faf2c04af9d0e97cd9359c0ebb163aee0e751693fdd9d22748338b3f"
+    },
+    {
+      "path": "src/games/_kit/words/blocked.ts",
+      "sha256": "aadba799270276b76d2de8fe2413e7b3dc310ccba92cef56c939b94b05c481cf"
+    },
+    {
+      "path": "src/games/_kit/words/data/blocklist.ts",
+      "sha256": "f213bea8597822375804b79444ef68f2982a72bbd01fdc5a0f0317ac68924e5b"
+    },
+    {
+      "path": "src/games/_kit/words/data/en.ts",
+      "sha256": "a9f446954231f5978f83c41988568cc63d80f493bc83800a54a89c71b7dc2d58"
+    },
+    {
+      "path": "src/games/_kit/words/data/vi.ts",
+      "sha256": "cd2b03888a5d21ac944e5e605a1c7ff2e62b30ef83abb031609352586563baf8"
+    },
+    {
+      "path": "src/games/_kit/words/dial.suite.ts",
+      "sha256": "dbd1305c1a9610747dd6d146b850fff0a9f231ecb365fa8da974ed4c3223903d"
+    },
+    {
+      "path": "src/games/_kit/words/dial.ts",
+      "sha256": "93fa0f4f22e5f66a0643bf6ef66e7ce83c72dd80b2a46ded0e03d707250ba1c1"
+    },
+    {
+      "path": "src/games/_kit/words/index.ts",
+      "sha256": "1ca7f30fc0f42ba570fa636019c3e982c49df7b8e931ed25130fbfae35cfd992"
+    },
+    {
+      "path": "src/games/_kit/words/options.ts",
+      "sha256": "fc9833adf091199bcf064f1ebe28990e95380cf42998efdca6fb0a540c4ccbec"
+    },
+    {
+      "path": "src/games/_kit/words/text.ts",
+      "sha256": "c67d1c72da2287da8f2d96a432e9a5dd5627ffe2fab301167ca0219bf6dcb065"
+    },
+    {
+      "path": "src/games/_kit/words/words.test.ts",
+      "sha256": "d983d1f46365d285692d5dda2db0fdccea69452cab69be30d29a2d2bb4f3c989"
+    },
+    {
+      "path": "src/shared/difficulty.test.ts",
+      "sha256": "45ca866877ed1452212b7296edf03dd354faed40da6ba94cb8ccd464b46b7a4f"
+    },
+    {
+      "path": "src/shared/difficulty.ts",
+      "sha256": "c2a71af4aedc82055353c76673b6cafe1589c7f0a241f5aba608fc39fd2990e2"
+    },
+    {
+      "path": "src/shared/game-contract.ts",
+      "sha256": "edaf1d445fd5f1312896fb4af8e8b304b713c4705d462efe92cba8a840830c64"
+    },
+    {
+      "path": "src/shared/game-ids.generated.ts",
+      "sha256": "0b647a79a25e3581068d73dfff4674630c27912005d7e8848e6701b1fdf19be6"
+    },
+    {
+      "path": "src/shared/rng.ts",
+      "sha256": "8b115300612c5270fd18aba817e1b87653be10a53778e6da09cf4698055933c5"
+    },
+    {
+      "path": "tools/mcp/README.md",
+      "sha256": "78913a20863cd7ddd4aae9b27d1ff661841218a4a6034a0a483914c8ac56064a"
+    },
+    {
+      "path": "tools/mcp/package-lock.json",
+      "sha256": "6641f3567efe0e746ba1d7d76918dd0420239b330c7457b27db0b9629a5e5335"
+    },
+    {
+      "path": "tools/mcp/package.json",
+      "sha256": "44816aa3d3f3629348b1b4044de0373e74fc96ca7b26b5a771736f866453d5d1"
+    },
+    {
+      "path": "tools/mcp/server.ts",
+      "sha256": "7baa6383ddc51e134c83ddc03a95e23220adb7fd41bea2621b7f5ba2c4924c83"
+    },
+    {
+      "path": "tools/mcp/test/server.test.ts",
+      "sha256": "5cdbcc77be1a861549ea957c4f5b94124994b58a070b74b7d8844b093d410219"
+    },
+    {
+      "path": "tools/mcp/tsconfig.json",
+      "sha256": "b4b74cb6fa9afd9cbde5003ddb529915c28176e4fabdaf943ace79297f51f1f6"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "af324b946eb5a7d560749040ddfa706654ba1433fe0f1871d9566cc9f11742be"
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "5105938a4edf171eb67aed941a3771aa39fd0a553e830ec1edc40bf2b44353d3"
+    },
+    {
+      "path": "vitest.config.ts",
+      "sha256": "9d87284abfe2388f3d9dea447c97eb02c90d4d4476cbb9a9de5ffa94f3dae799"
+    }
+  ]
+}
