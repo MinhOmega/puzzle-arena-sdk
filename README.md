@@ -57,6 +57,11 @@ from third-party sources and keeps their licences (CC BY 4.0, SCOWL, MIT); see N
 from `sdk/template/` keeps the template's Apache-2.0 headers. Add your own copyright line and declare your game's
 licence (any OSI-approved one) in `game.json`.
 
-This repository is exported from the Puzzle Arena platform repository by its `scripts/sdk-export.ts`.
-`EXPORT-MANIFEST.json` lists every file with its hash. Send changes as pull requests here. They are applied
-upstream and come back with the next export.
+## Contributing
+
+Pull requests are welcome. Read **[CONTRIBUTING.md](CONTRIBUTING.md)** first: commits need a DCO sign-off
+(`git commit -s`), and the scope rules say which files a pull request can change.
+
+This repository is exported from the Puzzle Arena platform repository by its `scripts/sdk-export.ts`, and
+`EXPORT-MANIFEST.json` lists every file with its hash. The maintainer lands your pull request through that
+repository. It then shows as Merged here, and your commits keep their authorship.

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "hashAlgorithm": "sha256-tree-v1",
-  "treeHash": "sha256:21005d437613379951efc07fe8f23ba56bb7a637658f43ff6d7cc3df1c8e60ec",
+  "treeHash": "sha256:ee3a16a491fd14288fdcf27e1af232fc50a3a7b900e84c2a0753329a16082cc0",
   "license": "Apache-2.0",
   "licenseOverrides": [
     {
@@ -23,12 +23,20 @@
       "sha256": "67c66aee1519926e3d75b770f07f9ade3c89637e8b8fbef51ea51796026cee1f"
     },
     {
+      "path": ".github/pull_request_template.md",
+      "sha256": "b52d1c58712ba8802dff4b2d5ddd23413a6936652cd42c748b0f723c099b1ae4"
+    },
+    {
       "path": ".github/workflows/ci.yml",
       "sha256": "caaa47c6e8ae66aa39c851fce93dbc2c4889855a1591414c0266a3bc7b5da539"
     },
     {
       "path": ".gitignore",
       "sha256": "468318802e3cc83e24223f42fb523ce94f4d0c8fd327cfbb97e4293a6bfefdea"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "59218d95ff83d11c12d3ec59caa578c32d34da1b88b3af98b23c1b98aa4d69a3"
     },
     {
       "path": "LICENSE",
@@ -56,7 +64,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "96d159d64a3fe9506609120bc0ca35a29fff02853f787a4ff56b5889ea212fb5"
+      "sha256": "6e7390d04ad2bf79c1d0109f2b08b98295d345509abbcb47f5f9ec63cf7554ec"
     },
     {
       "path": "REUSE.toml",
